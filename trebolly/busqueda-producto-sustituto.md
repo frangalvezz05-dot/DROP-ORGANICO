@@ -195,3 +195,66 @@ No he podido recorrer los feeds. Esto sale de los mentores y de fuentes con fech
   - efecto «¡hala!» en 1 s;
   - precio de impulso de 15-35 €;
   - y el filtro del precio de referencia (Lidl o Amazon).
+
+---
+## Búsqueda sin tener en cuenta los proveedores (30-nov, noche)
+### Hallazgo principal: en España, los gadgets genéricos ya tienen un precio de referencia bajo
+| Producto | Precio de referencia en España [DATO] | Veredicto |
+|---|---|---|
+| Arrancador de batería portátil | Lidl, < 40 € (y en la prensa); Amazon, 40-80 € | Descartado para pago |
+| Mini impresora térmica | Lidl, < 16 €; Amazon, ~16 € | Descartado |
+| Chaleco calefactable | MediaMarkt, 34,99 € | Descartado |
+| Cepillo de limpieza giratorio | Lidl, 16,99 € | Descartado |
+| Tendedero eléctrico | Amazon, ~52 €; MediaMarkt, Leroy Merlin | Descartado |
+
+**Conclusión:** con anuncios en España, un gadget genérico compite con Lidl, Amazon y MediaMarkt, que además salen en la prensa. Lo que escapa a esa comparación es lo **personalizado**: no hay «el mismo» en Lidl.
+
+### Señal de demanda fuerte: mascotas en Navidad
+- **El 53-54 % de los hogares españoles tiene mascota** [DATO, barómetro de AEDPAC 2026].
+- **El 76-85 % de los dueños les compra regalo en Navidad,** con un gasto medio de 26-35 € [DATO, AEDPAC y RSCE].
+- **Referentes fuera de España:**
+  - Crown & Paw (retratos de mascotas): >11 M$ el primer año, según una fuente secundaria [NO SEGURO];
+  - PupSocks (calcetines con la cara de la mascota): +70 % interanual con Facebook Ads [DATO, caso de CommonThread].
+- **En España no he encontrado competencia clara de retratos de mascota personalizados** al buscar en la web [NO SEGURO; falta mirar la Biblioteca de Meta].
+
+### Candidatos
+**DE PAGO: retrato personalizado de tu mascota (lienzo o lámina), con IA**
+- **Qué es:** la clienta sube una foto y recibe a su perro o gato como «rey o reina», o en estilo navideño, impreso en lienzo o lámina.
+- **Encaja con lo que ya sabéis hacer** (IA de imagen).
+- **Demostración en 3 s:** foto normal → retrato. Es una transformación de una imagen, no de la salud, así que es honesta.
+- **Precio:** 39,95-59,95 € según el tamaño, con packs (2 retratos o lienzo + adorno).
+- **Margen:** estimado en ~20-25 € si la impresión cuesta ~15-25 € con envío dentro de la UE [ESTIMACIÓN; depende del proveedor de impresión].
+- **Sin promesas de salud ni de resultados.** Es un regalo emocional para Navidad y Reyes (y los retratos «en memoria» de una mascota fallecida son ~la mitad del mercado según MyPoochFace [DATO]).
+- **Riesgos:**
+  - el plazo de fabricación para Navidad (fecha límite ~14-16 dic [ESTIMACIÓN]);
+  - la calidad de la impresión;
+  - montar la subida de la foto en la ficha;
+  - derechos de la imagen con IA y devoluciones de productos personalizados (el asesor);
+  - Shein vende mantas o calcetines con foto a 6-9 € (no retratos).
+
+**ORGÁNICO: adorno de Navidad con el retrato de tu mascota (mismo trabajo de IA, precio de impulso)**
+- **Bola o adorno para el árbol** con el retrato de la mascota (estilo navideño), a 19,95-24,95 € [ESTIMACIÓN].
+- **El contenido es la transformación:** «He puesto a mi perro en el árbol», foto → retrato → adorno colgado. Se hace sin cara y en 7-15 s.
+- **El mundo de las mascotas es de lo que más engancha en orgánico** [EXPERIENCIA]. Los vídeos son reales: la imagen es el producto.
+- **Los que comenten «¿cuánto cuesta?» van al enlace del perfil.** Si alguien quiere más, se le ofrece el lienzo.
+- **Riesgos:**
+  - es de temporada (hasta Reyes);
+  - después, se pasa a «retrato» o «en memoria».
+
+### Antes de decidir
+1. **Biblioteca de Meta (España):** buscar «retrato mascota», «tu perro como un rey», «retrato personalizado perro». Cuántos anunciantes hay y si tienen anuncios de ≥ 30 días.
+2. **TikTok o Reels:** buscar «mi perro como rey», «retrato de mi perro» y ver las visitas de los últimos 30 días.
+3. **Prueba de 0 €:** 3 transformaciones con mascotas de los fundadores o de amigos (con su permiso), publicadas en una cuenta nueva. Si una pasa de 5.000-7.000 visitas, adelante (Marc [-5U7E20GXL8]).
+4. **Después, el proveedor de impresión** (plazo para Navidad y coste).
+
+### Fuentes
+- [Lidl/arrancador (Motorpasión)](https://www.motorpasion.com/revision/lidl-tiene-40-euros-aparato-que-evitara-que-te-quedes-tirado-bateria)
+- [Lidl/mini impresora (Xataka Móvil)](https://www.xatakamovil.com/ofertas/hoy-lidl-mini-impresora-bolsillo-que-se-conecta-a-tu-movil-no-necesita-tinta)
+- [MediaMarkt/chaleco](https://www.mediamarkt.es/es/product/_chaleco-calefactor-inf-13-zonas-5-v-negro-147537292.html)
+- [Mascotas en España (Infobae)](https://www.infobae.com/espana/2026/06/05/espana-supera-los-15-millones-de-mascotas/)
+- [Regalos de Navidad a mascotas (Vandal/El Español)](https://vandal.elespanol.com/noticia/r39118/en-espana-la-navidad-tambien-va-para-las-mascotas-el-85-de-duenos-compra-regalos-a-sus-perros-y-gatos)
+- [Hogares con mascotas (Merca2)](https://www.merca2.es/2026/10/23/espana-animal-de-compania-2479500/)
+- [Caso PupSocks (CommonThread)](https://www.commonthreadco.com/blogs/coachs-corner/pupsocks-facebook-case-study)
+- [Caso MyPoochFace (MarketingSherpa)](https://marketingsherpa.com/article/case-study/my-pooch-face-social-media-strategy)
+- [Crown & Paw (Ecommerce Fastlane)](https://ecommercefastlane.com/pet-industry-trends-growth-statistics-in-2021-and-beyond-unleashing-your-ecommerce-pet-marketing-strategies/)
+- [Shein, mantas personalizadas](https://m.shein.com/es/Customized-Throws-c-9135.html)
