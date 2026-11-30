@@ -143,3 +143,42 @@ No he podido recorrer los feeds. Esto sale de los mentores y de fuentes con fech
 - [Buffer · Frecuencia de publicación en TikTok](https://buffer.com/resources/how-often-should-you-post-on-tiktok/)
 - [Posonty · Productos más vendidos de TikTok Shop España para afiliados](https://posonty.es/mejores-productos-vender-tiktok-shop-afiliado-espana/)
 - Mentores: Marc [-5U7E20GXL8], [oposIsO1i90], [ZB2fSfh9rZA].
+
+---
+## Actualización (30-nov, noche): comprobación hecha por Claude sin la otra IA
+**Qué he podido comprobar:**
+- Solo con el buscador web.
+- Leer directamente las tiendas (Amazon, Lidl, MediaMarkt, CJ, TikTok) desde aquí está bloqueado, y no lo salto.
+- Dropea y CJ, con coste y stock, siguen necesitando vuestra cuenta.
+
+### Los dos candidatos NO pasan
+**Tendedero eléctrico:**
+- Lo venden Amazon (~52 € en oferta), MediaMarkt (InnovaGoods, Klack, Briebe), Leroy Merlin, PcComponentes y ManoMano, a 52-90 €, con entrega rápida [DATO].
+- Hay demanda («el tendedero con calefactor más buscado de Amazon», feb-2026 [DATO]), pero es un producto de tienda de toda la vida.
+- No he encontrado ficha en CJ ni ninguna prueba de que sea viral en TikTok.
+- **Descartado.**
+
+**Cepillo eléctrico giratorio:**
+- Lidl tiene el SilverCrest a **16,99 €** (4,3/5, 98 opiniones, nov-2026) y otro por menos de 20 €, y la prensa lo anuncia cada pocas semanas [DATO].
+- En Amazon, el más vendido (Fydee) está a 37,97 € [DATO].
+- Con un precio de referencia de 17 €, venderlo a 30-40 € con anuncios no sale.
+- **Descartado.**
+
+**Filtro nuevo:** **el «precio de referencia».**
+- Si Lidl o Amazon lo venden por menos de la mitad de nuestro precio, con entrega rápida y con salidas en prensa, se descarta.
+- A partir de ahora, cada candidato pasa este filtro con el buscador antes de nada.
+
+### Orgánico: afiliado de TikTok Shop
+- **Entre el 70 % y el 87 % de las ventas de TikTok Shop España las hacen creadores** [DATO: 70,2 % según Kalodata/Lengow (2.º trimestre de 2026); 87 % en el top 50 de abril de 2026 según Lengow].
+- **Requisitos de afiliado en España, sin confirmar:** una fuente antigua habla de 2.000 seguidores, ser mayor de 18 años, cuenta de España y un vídeo en los últimos 28 días [NO SEGURO].
+- **Las cuentas nuevas con miles de visitas** suelen crecer primero con vídeos de producto para desbloquear la cesta [EXPERIENCIA].
+- **Plan posible:** cuenta nueva de un nicho, con 1-3 vídeos al día. Al llegar al umbral, afiliado (sin stock ni empresa). Mientras tanto, enlace a nuestra tienda en el perfil.
+
+### Lo que hace falta para acabar la búsqueda sin la otra IA
+- **Producto:** que Fran pase aquí una lista o capturas del catálogo de Dropea (o de CJ), con nombre, coste, envío y stock en España.
+  - Mejor de la sección de más vendidos o de tendencias.
+  - Con eso, hago el filtro completo en minutos: precio de referencia, margen, demostración, promesas y temporada.
+- **Orgánico:** que Fran pase aquí 5-10 capturas o enlaces de esas cuentas nuevas con miles de reproducciones:
+  - el perfil, con la fecha del primer vídeo y las visitas;
+  - y el primer fotograma de los vídeos con el texto.
+  - Con eso saco qué tienen en común.
