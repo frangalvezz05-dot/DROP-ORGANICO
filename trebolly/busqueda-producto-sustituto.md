@@ -182,3 +182,16 @@ No he podido recorrer los feeds. Esto sale de los mentores y de fuentes con fech
   - el perfil, con la fecha del primer vídeo y las visitas;
   - y el primer fotograma de los vídeos con el texto.
   - Con eso saco qué tienen en común.
+
+## Aclaración de Fran (30-nov): orgánico = cuentas de producto que venden en su propia tienda (no TikTok Shop por fuerza)
+- **Lo que se estudia:** cuentas nuevas de producto en TikTok y Reels que en días consiguen miles de visitas y llevan la venta a su propia tienda (enlace en el perfil o en un comentario fijado). TikTok Shop era solo contexto.
+- **Lo que sigue valiendo:** los puntos 1-7 del apartado 4 (cuenta nueva de un producto, 1-3 vídeos al día, acción en el segundo 1, 7-20 s, aspecto nativo, problema → demostración → resultado, regla de Marc).
+- **Cómo venden sin TikTok Shop:**
+  - enlace en el perfil (en Instagram, desde el primer día; en TikTok, el enlace del perfil puede pedir un mínimo de seguidores o una cuenta de empresa [NO SEGURO]);
+  - comentario fijado («lo tienes en el enlace del perfil»);
+  - y respuestas a «¿dónde lo compro?».
+  - Por eso conviene empezar en Reels y TikTok a la vez.
+- **El producto para orgánico tiene que pasar, además:**
+  - efecto «¡hala!» en 1 s;
+  - precio de impulso de 15-35 €;
+  - y el filtro del precio de referencia (Lidl o Amazon).
