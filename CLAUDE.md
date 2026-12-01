@@ -1,5 +1,8 @@
 # Instrucciones para Claude en este proyecto
 
+## Lo primero (relevo «Orgánico Variant»)
+Si abres este proyecto desde el repositorio `organico-variant`, o Fran te dice «sigue», lee `EMPIEZA-AQUI.md` y haz la tarea pendiente que indica. En ese repositorio se trabaja en la rama `main`.
+
 Lee `00-LEEME-PRIMERO.md` y `.claude/skills/organico-ebook/SKILL.md` al empezar. Cumple sus reglas siempre.
 
 ## Usuario

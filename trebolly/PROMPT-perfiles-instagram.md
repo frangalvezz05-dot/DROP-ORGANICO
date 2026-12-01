@@ -77,5 +77,5 @@ Guárdalo en `trebolly/analisis-perfiles-instagram.md`, con esta estructura:
 
 Después:
 - añade una línea en `memoria/estado.md`;
-- haz commit y push a la rama `claude/eager-dirac-x9n7c8`;
+- haz commit y push a la rama de trabajo: `main` en `organico-variant`; `claude/eager-dirac-x9n7c8` en `DROP-ORGANICO`;
 - dile a Fran «hecho» para que la sesión de la nube lo integre en las conclusiones.
