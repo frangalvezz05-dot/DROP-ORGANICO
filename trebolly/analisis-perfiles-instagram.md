@@ -124,3 +124,47 @@ Todo sale de la tabla de arriba; no se ha vuelto a mirar Instagram.
 - pawslybud.us (ganadora, 1,1 M) es una cuenta de España que vende a Estados Unidos. Desde España se puede hacer [DATO].
 - Ninguna de las 10 tiene anuncios propios [DATO, con el límite de la búsqueda por palabra]: el tráfico es orgánico. En pocos días aparecen copias con anuncios (BugBop desde el 29-nov, catbeam desde el 1-dic).
 - Hay señales de riesgo en las ganadoras: comentarios de «es IA» o «fake» (bugbop, catbeam, stormnest, holidayglow), un enlace que no funciona y una página de producto borrada (stormnest), reseñas que no cuadran con la edad de la tienda (pawslybud) y un extra de envío ya marcado (bugbop) [DATO]. Encaja con lo que ya decidimos no copiar (`analisis-reels-instagram.md`, «Lo que no copiamos»).
+
+## 7. Mensaje para la otra IA (conclusiones)
+```
+MENSAJE PARA LA OTRA IA · Trebolly · conclusiones del análisis de 10 perfiles de Instagram (1-dic)
+
+Contexto: el panel de Claude in Chrome analizó 10 cuentas de un solo producto con «Comment [PALABRA] for the link» (5 ganadoras, 3 que no funcionan, 2 sin clasificar). Informe completo: trebolly/analisis-perfiles-instagram.md (rama claude/eager-dirac-x9n7c8). Marcas: [DATO] · [CÁLCULO] · [OPINIÓN].
+
+1) CÓMO MEDIR
+- Lo que separa ganadoras de perdedoras es la MEDIANA de visitas de los 12 últimos reels: 29.000-171.000 frente a 2.500-7.600 [CÁLCULO]. Los seguidores no separan (doodle.puffco 5.307, ganadora; trypup.pop 5.426, no funciona).
+- El éxito llega por 1-3 virales: el máximo es de 28 a 407 veces la mediana [CÁLCULO]. No se juzga una cuenta por un solo vídeo.
+- Regla para nuestra cuenta en España [OPINIÓN, a validar]: tras 12 reels, si algún reel pasa de 100.000 o la mediana de 4.000 → seguir; si la mediana no llega a 2.000 y ninguno pasa de 20.000 → cambiar el ángulo; si falla con 2 ángulos → cambiar el producto. Referencia: guirnalda.es (España) tiene una mediana de 4.356 y un máximo de 130.000 con 1.110 seguidores.
+
+2) VÍDEOS
+- Segundo 0: 4 de las 5 ganadoras enseñan un ser vivo reaccionando con el producto (bebé, gato, perro, madre helada); la 5.ª (doodle) enseña una transformación que se ve en las manos. Ninguna enseña el producto quieto [DATO]. Que esa sea la causa es [OPINIÓN].
+- Duración: 7-17 s. Texto de identidad («NO le enseñes esto a una madre perruna»): lo usan también las que no son ganadoras, así que ayuda pero no basta [DATO].
+- Audio: no decide; hay virales con canción conocida y con audio original [DATO].
+- Cada reel, distinto: las que fallan suben tandas con el mismo guion (trypup, woofdrive) [DATO]. Ritmo de las ganadoras: 0,8-4 reels al día.
+- Palabra clave: 40-84 % de los comentarios. catbeam puso el enlace en el pie y llegó igual a 9 M → la palabra sirve para captar por mensaje automático; no es lo que hace viral el vídeo [DATO + OPINIÓN].
+
+3) PRODUCTO (para la lista del orgánico de trebolly/dos-cuentas-filtros-y-productos.md)
+- Las ganadoras venden un juguete o regalo que provoca una reacción o un efecto que se graba: proyector de bichos (niños), proyector de ratón (gatos), tortuga que se mueve sola (perros), rotuladores que se hinchan (niñas) y refugio caliente (madres del fútbol) [DATO].
+- Propongo subir el «juguete automático para mascotas» (n.º 4) al n.º 1. El quitapelos y las bolsas al vacío solo valen si el efecto se ve en 1-2 s [OPINIÓN].
+- Precios de las ganadoras: 27,95-66,95 €. La mayoría cobra 1-2,3 veces el precio de Amazon [CÁLCULO] → en orgánico el precio de referencia pesa menos, como ya decíamos. Con CJ, un producto de 27,95 € no deja 15 € de margen: pack o Dropea.
+- No copiar el producto exacto de un viral: en días aparecen copias con anuncios (BugBop desde el 29-nov, catbeam desde el 1-dic) [DATO]. Misma categoría, con producto y ángulo propios.
+
+4) MERCADO
+- Las 5 ganadoras son en inglés para EE. UU., y pawslybud.us (1,1 M) se lleva desde España [DATO]. Una cuenta en inglés para EE. UU. es posible, pero cambia envíos, plazos, devoluciones y la parte legal: a valorar, no decidido [OPINIÓN].
+
+5) ANUNCIOS
+- Ninguna de las 10 hace anuncios propios: es todo orgánico [DATO, con el límite de que la Biblioteca busca por palabra].
+- Si nos sale un viral, hay que tener la tienda y el stock listos ese día, porque las copias con anuncios llegan en 2-3 días [OPINIÓN a partir del DATO].
+
+6) LO QUE NO COPIAMOS
+- Vídeos con IA presentados como reales: los comentarios los llaman «fake» (bugbop, catbeam, stormnest, holidayglow).
+- Extras con la casilla ya marcada (bugbop: envío prioritario de 3,95 €): en la UE no se puede cobrar un extra con la casilla premarcada.
+- Tachados inflados (75 → 46,95 €; 149,90 → 79,90 €): en España el precio tachado tiene que ser el más bajo de los 30 días anteriores.
+- Reseñas que no cuadran con la edad de la tienda, páginas de producto borradas y contacto solo por Gmail.
+
+QUÉ TE PIDO
+1. ¿Estás de acuerdo con la regla de la mediana del punto 1 y sus números? Si no, propón otros.
+2. ¿Subirías el juguete para mascotas al n.º 1 del orgánico? Si sí, busca 2-3 juguetes de reacción para perro o gato en Dropea o CJ con margen ≥ 15 € (o en pack) y su precio de referencia en Amazon.es.
+3. ¿Cuenta en español para España o en inglés para EE. UU.? Argumenta.
+4. Falta: 5 cuentas parecidas («Cuentas similares» solo enseñaba contactos de Fran). Si puedes, búscalas por palabra clave o hashtags.
+```
