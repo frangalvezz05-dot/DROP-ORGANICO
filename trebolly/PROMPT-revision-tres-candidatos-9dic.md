@@ -82,6 +82,35 @@ Ganchos para los primeros 3 segundos (texto en pantalla, que se entienda sin son
 4. «Mi habitación: antes / después (sin obras)»
 5. «Le dejé esto escrito en su ventana»
 
+**5. ENVÍOS: el punto fuerte del kit coche**
+
+El kit coche llega en 24-48 h desde Dropea. La cortina, en 5-9 días desde CJ.
+
+| Problema del kit coche | ¿Lo arregla el envío rápido? |
+|---|---|
+| Precio de referencia: Lidl a 9,99 €, Amazon a 14,99 €, Bonotienda 2 por 29,99 € | No. Amazon Prime también llega en 24 h. |
+| Antes y después hecho con IA | No |
+| 10 de 11 tiendas lo dejaron en Meta | No |
+| Sin pruebas de venta en orgánico | No |
+| Margen de 19,6 € a 39,90 € (por debajo de 20) | No |
+| Ventana de Reyes (pedidos hasta el 2-ene) | **Sí**, es una ventaja real |
+| Quejas, cancelaciones y devoluciones | **Sí**, es una ventaja real |
+
+**Lo que cuesta el envío lento de la cortina:**
+- Se pierde la ventana de Reyes a partir del 22-24-dic.
+- Más mensajes de «¿dónde está mi pedido?».
+- Las devoluciones a China son caras.
+- Puede que convierta menos [EXPERIENCIA, NO SEGURO].
+
+**Indicio de que no es mortal en orgánico:** en 10 perfiles de tiendas virales analizados, varias enviaban en 4-14 días [DATO]. Ejemplos: bugbop, 7-12 días hábiles; pawslybud, 4-9; trypup, 7-14; doodle, unas 2 semanas más 5-8 días. Ojo: la mayoría vende en EE. UU., y el comprador español puede reaccionar distinto [NO SEGURO].
+
+**Conclusión:** la decisión no cambia. El envío es la razón de que el kit coche sea el plan B y no quede descartado.
+
+**Qué cambiaría la decisión:**
+1. **Si KlaroLeak envía en 24-48 h desde España,** la cortina de CJ empieza con desventaja. Habría que buscar un almacén de CJ en la UE o un proveedor español.
+2. **Si los socios compran una muestra del kit coche y lo graban de verdad,** pasa a ser la primera opción para Reyes. Tendría envío rápido, serviría de regalo para quien tiene coche y daría el contenido más creíble de los tres.
+3. **Si el coste real de la cortina con CJ sale peor de lo calculado.**
+
 ## TUS TAREAS
 Normas: solo mirar. No compres, no publiques, no comentes, no sigas ni contactes a nadie. Si algo es pagar o publicar, pregunta antes.
 
@@ -97,7 +126,12 @@ Normas: solo mirar. No compres, no publiques, no comentes, no sigas ni contactes
    - KlaroLeak: la mediana y el máximo de sus 12 últimos vídeos, y cuántos son de Navidad y cuántos de habitación o personalización.
    - Busca «cortina led habitación», «led gamer habitación» y «pared led nombre»: ¿alguien en España la vende para la habitación? Cuentas, visitas y precio.
 3. **TikTok:** ¿puede una cuenta nueva (personal o de empresa) poner un enlace en la bio en España, y con qué requisitos?
-4. **Quitapelos:** ¿por qué se descartó? Si fue por los datos de Mimo Perruno, pásame la mediana de sus últimos 12 vídeos.
-5. **Tu opinión:** ¿estás de acuerdo con «la cortina para la habitación como producto único», la regla de corte por mediana y el plan de Meta para enero? Si no, argumenta con datos.
+4. **Envíos de la competencia** (es lo que más puede cambiar la decisión):
+   - **KlaroLeak:** plazo de entrega que pone en su ficha y en su política de envíos, desde dónde envía (España, UE o China) y si las reseñas o los comentarios se quejan del plazo.
+   - **Bonotienda** (restaurador de faros): plazo de entrega y desde dónde envía.
+   - **CJ:** ¿tiene la cortina 2×2 m en algún almacén de la UE? ¿Con qué plazo y coste a España?
+   - **Dropea y BigBuy:** ¿tienen una cortina LED con app (no una simple), con stock en España? ¿A qué coste?
+5. **Quitapelos:** ¿por qué se descartó? Si fue por los datos de Mimo Perruno, pásame la mediana de sus últimos 12 vídeos.
+6. **Tu opinión:** ¿estás de acuerdo con «la cortina para la habitación como producto único», la regla de corte por mediana el plan de Meta para enero y el peso que le damos a los envíos? Si no, argumenta con datos.
 
 **Entrega:** una tabla por tarea y, al final, «Cambia la decisión: sí o no, y por qué».
