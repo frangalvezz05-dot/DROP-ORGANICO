@@ -132,6 +132,6 @@ Normas: solo mirar. No compres, no publiques, no comentes, no sigas ni contactes
    - **CJ:** ¿tiene la cortina 2×2 m en algún almacén de la UE? ¿Con qué plazo y coste a España?
    - **Dropea y BigBuy:** ¿tienen una cortina LED con app (no una simple), con stock en España? ¿A qué coste?
 5. **Quitapelos:** ¿por qué se descartó? Si fue por los datos de Mimo Perruno, pásame la mediana de sus últimos 12 vídeos.
-6. **Tu opinión:** ¿estás de acuerdo con «la cortina para la habitación como producto único», la regla de corte por mediana el plan de Meta para enero y el peso que le damos a los envíos? Si no, argumenta con datos.
+6. **Tu opinión:** ¿estás de acuerdo con «la cortina para la habitación como producto único», la regla de corte por mediana, el plan de Meta para enero y el peso que le damos a los envíos? Si no, argumenta con datos.
 
 **Entrega:** una tabla por tarea y, al final, «Cambia la decisión: sí o no, y por qué».
