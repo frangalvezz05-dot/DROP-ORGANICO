@@ -108,3 +108,31 @@
 - **ITV y faros:** autofacil.es (superar-itv-faros-translucidos), merca2.es (truco-itv-faros).
 - **Taller:** muchoneumatico.com (30-60 € por faro), sensorautomotriz.com (Midas, 75 €).
 - **Kits:** motor16.com (Lidl, 9,99 €), ofertitas.es (ZCenter, 14,99 €).
+
+## Añadido: ¿y los envíos? (pregunta de Fran)
+**Qué arregla y qué no el envío rápido del kit coche (Dropea, 24-48 h):**
+
+| Problema del kit coche | ¿Lo arregla el envío rápido? |
+|---|---|
+| Precio de referencia: Lidl a 9,99 €, Amazon a 14,99 €, Bonotienda 2 por 29,99 € | No. Amazon Prime también llega en 24 h. |
+| El antes y después hecho con IA (resultado inventado) | No |
+| 10 de 11 tiendas lo dejaron en Meta | No |
+| Sin pruebas de venta en orgánico | No |
+| Margen de 19,6 € a 39,90 € (por debajo de 20) | No |
+| La ventana de Reyes (pedidos hasta el 2-ene) | **Sí**, es una ventaja real |
+| Quejas, cancelaciones y devoluciones | **Sí**, es una ventaja real |
+
+**Lo que cuesta el envío lento de la cortina (CJ, 5-9 días):**
+- Se pierde la ventana de Reyes a partir del 22-24-dic.
+- Más mensajes de «¿dónde está mi pedido?».
+- Las devoluciones a China son caras.
+- Puede convertir menos [EXPERIENCIA, NO SEGURO].
+
+**Indicio de que no es mortal en orgánico:** en los 10 perfiles analizados, varias tiendas que se hicieron virales enviaban en 4-14 días [DATO]. Ejemplos: bugbop, 7-12 días hábiles; pawslybud, 4-9; trypup, 7-14; doodle, unas 2 semanas más 5-8 días. La mayoría venden en EE. UU., así que el comprador español puede reaccionar distinto [NO SEGURO].
+
+**Conclusión:** la decisión no cambia, pero el envío es la razón de que el kit coche sea el plan B y no se descarte.
+
+**Qué la cambiaría:**
+1. **Que KlaroLeak envíe en 24-48 h desde España.** Entonces la cortina de CJ saldría con desventaja: habría que buscar un almacén de CJ en la UE o un proveedor en España.
+2. **Que aceptéis comprar una muestra del kit coche y grabarlo de verdad.** Pasaría a ser la primera opción para Reyes: con envío rápido, regalo para quien tiene coche y el contenido más creíble de los tres.
+3. **Que el coste real de la cortina con CJ sea peor de lo calculado.**
