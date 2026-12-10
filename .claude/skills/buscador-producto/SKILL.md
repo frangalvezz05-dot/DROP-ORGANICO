@@ -24,7 +24,8 @@ description: Busca productos ganadores y productos de ola (los que empiezan a su
    - familias (por defecto: habitación y luz, mascotas, frío en casa, orden de año nuevo, San Valentín, más los mundos de los socios si están en `memoria/estado.md`).
 
    Si no contesta en el mensaje siguiente, usa lo de por defecto. Después trabajas solo hasta el informe.
-4. Crea `trebolly/busquedas/AAAA-MM-DD.json` con `[]` y ve guardando cada candidato en cuanto lo tengas. Si la sesión se corta, no se pierde nada.
+4. Si hay un archivo `trebolly/busquedas/*-nube.json` con candidatos que digan «FALTAN DATOS», empieza por completarlos: es una búsqueda hecha desde la nube, sin Chrome.
+5. Crea `trebolly/busquedas/AAAA-MM-DD.json` con `[]` y ve guardando cada candidato en cuanto lo tengas. Si la sesión se corta, no se pierde nada.
 
 ## 1. Reglas que no se saltan
 - **Solo mirar.**
