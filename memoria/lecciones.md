@@ -16,3 +16,5 @@ _Formato: fecha · fase · qué pasó · causa · qué cambiamos._
 - Los filtros se pisaban: con los costes de Dropea y 20 € de margen mínimo, por debajo de unos 33 € no pasa ningún producto, y a 39,90 € hace falta un producto de 6 € que en Amazon cueste 20 € o más (casi no existe). Antes de fijar filtros, calcular qué franja de coste y precio dejan viva.
 - Tres rondas de candidatos sin lanzar ninguno = parálisis por análisis. En orgánico la prueba cuesta tiempo, no dinero: filtrar en 15 minutos y lanzar.
 - Buscar de la demanda al proveedor, no del catálogo del proveedor a la demanda.
+- (10-dic, tarde) El método de la mañana también suspendió: llevaba dentro el mínimo de 20 € en el suelto. Antes de dar un método por bueno, aplicarlo hacia atrás a los candidatos ya conocidos: si mata también a los que tenían señales de venta, está mal.
+- El producto de Meta sale mejor del ganador del orgánico: con 100 € y un CPM de 25 € solo hay unas 80 visitas, y con eso no se puede juzgar por ventas.

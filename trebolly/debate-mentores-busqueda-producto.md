@@ -1,4 +1,6 @@
 # Cómo buscar producto: debate con los mentores (10-dic-2026)
+> **SUSTITUIDO** por `mesa-mentores-metodo-busqueda.md`: el filtro 1 (44,90-49,90 € con coste de 10-14 €) era demasiado estricto para orgánico y no había carril para Meta.
+
 **Marcas:** [DATO] · [CÁLCULO] · [OPINIÓN] · [mentor + ID del vídeo] (sus cifras de ingresos no están verificadas y los tres venden algo: mentorías, herramientas con enlace o logística).
 **Fuente:** resúmenes de vídeos en `ebooks-drop-organico/conocimiento/general/` y `PROMPT-MAESTRO-PRODUCTOS-GANADORES.md` (17-nov).
 
