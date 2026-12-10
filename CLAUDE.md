@@ -5,6 +5,9 @@ Si abres este proyecto desde el repositorio `organico-variant`, o Fran te dice �
 
 Lee `00-LEEME-PRIMERO.md` y `.claude/skills/organico-ebook/SKILL.md` al empezar. Cumple sus reglas siempre.
 
+## Buscar producto
+Si Fran dice «busca producto» (o «busca productos ganadores», «pasada de búsqueda»), usa la skill `.claude/skills/buscador-producto/SKILL.md`. Solo funciona en la sesión LOCAL con Claude in Chrome.
+
 ## Usuario
 Fran. Estudiante de Marketing, trabaja sin código. Respuestas en español, directas, sin tecnicismos.
 Si una tarea necesita código, lo ejecutas tú; a Fran no le pides que programe.
