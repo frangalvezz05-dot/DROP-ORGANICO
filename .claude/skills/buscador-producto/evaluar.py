@@ -133,6 +133,9 @@ def evaluar(f):
         c["M1"] = "si" if s >= CFG["meta_margen_min"] else "no"
     else:
         c["O1"] = c["M1"] = ""
+        if precio:  # sin coste: al menos el techo de coste para que pase
+            out.update(coste_max_organico=round(margen(precio, 0, 1, extra) - CFG["organico_margen_suelto_min"], 2),
+                       coste_max_meta=round(margen(precio, 0, 1, extra) - CFG["meta_margen_min"], 2))
     cd, cb = num(f.get("com_donde")), num(f.get("com_mas_barato"))
     c["O3"] = ("si" if (cb < 3 and cb < cd) else "no") if (cd is not None and cb is not None) else sino(f.get("O3"))
     ref = num(f.get("precio_amazon_lidl"))

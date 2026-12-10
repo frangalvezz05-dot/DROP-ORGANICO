@@ -1,0 +1,58 @@
+{
+ "mueve peluche perros que sola tortuga": {
+  "producto": "Tortuga de peluche que se mueve sola (perros)",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (O1, O2, O3, O4, O6)",
+  "fase_ola": "ESTABLE",
+  "nota": 33
+ },
+ "gatos para proyector raton": {
+  "producto": "Proyector de ratón para gatos",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (O1, O2, O3, O4, O6, O7)",
+  "fase_ola": "SIN_DATOS",
+  "nota": 23
+ },
+ "bichos ninos para pisar proyector": {
+  "producto": "Proyector de bichos para pisar (niños)",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (O1, O2, O3, O4, O6, O7)",
+  "fase_ola": "SIN_DATOS",
+  "nota": 23
+ },
+ "calor con hinchan que rotuladores": {
+  "producto": "Rotuladores 3D que se hinchan con calor",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (O1, O2, O3, O4, O6, O7)",
+  "fase_ola": "SIN_DATOS",
+  "nota": 23
+ },
+ "aletea gatos juguete pajaro para que": {
+  "producto": "Juguete de pájaro que aletea para gatos",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (O1, O2, O3, O4, O6, O7)",
+  "fase_ola": "SIN_DATOS",
+  "nota": 18
+ },
+ "calefactable manta ponible": {
+  "producto": "Manta calefactable ponible",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (M1, M3, M4, M7)",
+  "fase_ola": "SIN_DATOS",
+  "nota": 18
+ },
+ "bolsas mini selladora": {
+  "producto": "Mini selladora de bolsas",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (O1, O2, O3, O4, O6, O7)",
+  "fase_ola": "SIN_DATOS",
+  "nota": 18
+ },
+ "automatico lanzador para pelotas perros": {
+  "producto": "Lanzador automático de pelotas para perros",
+  "fecha": "2026-12-10",
+  "veredicto": "FALTAN DATOS (M1, M3, M4, M7)",
+  "fase_ola": "SIN_DATOS",
+  "nota": 13
+ }
+}
