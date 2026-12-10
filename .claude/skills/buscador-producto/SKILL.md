@@ -1,89 +1,154 @@
 ---
 name: buscador-producto
-description: Busca productos ganadores para Trebolly (orgánico y Meta) navegando en el Chrome de Fran con Claude in Chrome (TikTok, Instagram, Biblioteca de anuncios de Meta, Amazon.es, AliExpress, Lidl, Google Trends y Dropea), aplica el método v2, calcula márgenes y deja un informe con los finalistas. Usar cuando Fran diga "busca producto", "busca productos ganadores", "/buscador-producto", "pasada de búsqueda" o "busca para Meta".
+description: Busca productos ganadores y productos de ola (los que empiezan a subir) para Trebolly, en orgánico y en Meta. Navega en el Chrome de Fran con Claude in Chrome (TikTok, Instagram, Biblioteca de anuncios, Amazon.es, AliExpress, Lidl, Google Trends y Dropea), mide en qué fase de la ola está cada producto, calcula márgenes, aplica el método v2 y entrega los finalistas. Usar cuando Fran diga "busca producto", "busca productos ganadores", "productos de ola", "pasada de búsqueda", "radar de olas" o "busca para Meta".
 ---
 
-# Buscador de producto (método v2, casi automático)
+# Buscador de producto y radar de olas (Trebolly)
 
-Fuente del método: `trebolly/mesa-mentores-metodo-busqueda.md`. Si algo de aquí lo contradice, manda ese documento.
+**Método:** `trebolly/mesa-mentores-metodo-busqueda.md`. Si algo choca con él, manda el método.
+**Consulta:**
+- `references/fuentes.md`: cómo leer cada web, con URL y textos de pantalla.
+- `references/cuentas-vigilar.md`: la competencia que hay que revisar.
+- `references/campos.md`: qué va en cada campo del JSON.
 
-## 0. Antes de empezar (1 minuto)
-1. `git pull` de la rama de trabajo. Lee `memoria/estado.md` y la última búsqueda en `trebolly/busquedas/` (para no repetir productos).
-2. Esto **solo funciona en la sesión LOCAL** (el ordenador de Fran), con la extensión Claude in Chrome activa.
-   - Si existe la skill `chrome-browser`, léela antes del primer paso.
-   - Si no tienes las herramientas `mcp__claude-in-chrome__*`, búscalas con ToolSearch. Si no aparecen, para y dile a Fran: «Abre Chrome con la extensión de Claude y vuelve a decirme "busca producto"».
-3. Pregunta a Fran **una sola vez** (si no lo ha dicho ya):
+**Promesa honesta:** esto sube la probabilidad de dar con un producto que venda, no lo garantiza. Ningún informe dice «ganador seguro».
+
+## 0. Arranque (2 minutos)
+1. `git pull`. Lee `memoria/estado.md` y el último informe de `trebolly/busquedas/`.
+2. Esta skill solo funciona en la **sesión LOCAL** con Chrome abierto y la extensión Claude in Chrome.
+   - Carga las herramientas en una sola llamada: `ToolSearch "select:mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__tabs_create_mcp,mcp__claude-in-chrome__navigate,mcp__claude-in-chrome__get_page_text,mcp__claude-in-chrome__read_page,mcp__claude-in-chrome__find,mcp__claude-in-chrome__computer,mcp__claude-in-chrome__tabs_close_mcp"`. Si alguna no existe, sigue con las que salgan: lo básico es navegar y leer la página.
+   - Si no aparecen o no responden, para y di a Fran: «Abre Chrome con la extensión de Claude activada y vuelve a decirme "busca producto"». No sigas sin navegador: inventarías datos.
+   - Llama a `tabs_context_mcp`, abre **una pestaña nueva** y trabaja solo en ella. Si Chrome te pide permiso para una web, avisa a Fran y espera.
+3. Pregunta a Fran **una sola vez**, en un mensaje:
    - carril: orgánico, Meta o los dos (por defecto, los dos);
-   - familias o mundos (por defecto: habitación y luz, mascotas, frío en casa, orden de año nuevo, San Valentín, y los mundos de los socios si están en `memoria/estado.md`).
-   Después trabaja solo hasta el informe, sin volver a preguntar.
+   - familias (por defecto: habitación y luz, mascotas, frío en casa, orden de año nuevo, San Valentín, más los mundos de los socios si están en `memoria/estado.md`).
 
-## 1. Reglas que no se saltan nunca
-- **Solo mirar.** No comentar, no seguir, no dar «me gusta», no mandar mensajes, no comprar, no añadir al carrito, no rellenar formularios. Tampoco crear cuentas ni pagar nada.
-- **Ritmo humano:** 4-8 segundos entre páginas y 60 páginas como máximo por pasada. Trabaja en una pestaña nueva y ciérrala al acabar.
-- **Captcha, «demasiadas peticiones» o pantalla de inicio de sesión:** deja esa fuente, apúntalo en el informe y sigue con las otras. Nunca intentes saltar un captcha ni un bloqueo.
-- **Dropea:** solo leer el catálogo con la sesión que Fran ya tiene abierta.
-- **Datos:** apunta solo lo que ves en pantalla. Lo que no ves va vacío, no lo estimes. Las estimaciones van en «notas» con [ESTIMACIÓN].
-- **Nada de productos de marca registrada, salud, armas, adultos ni copias.**
+   Si no contesta en el mensaje siguiente, usa lo de por defecto. Después trabajas solo hasta el informe.
+4. Crea `trebolly/busquedas/AAAA-MM-DD.json` con `[]` y ve guardando cada candidato en cuanto lo tengas. Si la sesión se corta, no se pierde nada.
 
-## 2. La pasada (en este orden)
-Objetivo: **25-40 candidatos** en `trebolly/busquedas/AAAA-MM-DD.csv`, copiando la cabecera de `trebolly/plantilla-embudo-producto.csv`.
+## 1. Reglas que no se saltan
+- **Solo mirar.**
+  - Ni comentar, ni seguir, ni dar «me gusta», ni guardar, ni mandar mensajes.
+  - Ni comprar, ni añadir al carrito, ni rellenar formularios.
+  - Ni crear cuentas ni pagar. Las cuentas son las personales de Fran.
+- **Ritmo de persona:** de 5 a 10 segundos entre páginas, 90 páginas como máximo por pasada y unos 75 minutos.
+  - En Instagram, 25 páginas como máximo, porque es la cuenta personal de Fran.
+  - Si una web avisa de «actividad inusual», se deja esa web **del todo** hasta la pasada siguiente.
+- **Vídeos ajenos:** no se descargan ni se resuben. Se copia el patrón (gancho, emoción, estructura), nunca el vídeo.
+- **Bloqueos:** si aparece un captcha, «demasiadas solicitudes», una pantalla de inicio de sesión o un aviso de actividad inusual, cierra esa fuente para toda la pasada, apúntalo y sigue con las otras. **Nunca** intentes resolver ni saltar un captcha o un bloqueo.
+- **Datos:**
+  - un número solo entra si lo has visto en pantalla;
+  - si no lo ves, el campo va vacío;
+  - lo calculado o supuesto va en `notas` con [ESTIMACIÓN].
+  - Nunca rellenes un hueco «por lógica».
+- **Antes de investigar un producto:** `python .claude/skills/buscador-producto/evaluar.py --visto "nombre"`.
+  - «YA VISTO» → sáltalo.
+  - «REVISAR» → solo vuelve a medir la ola.
+- **Descarta sin investigar:**
+  - ropa o calzado con tallas;
+  - productos frágiles (cristal) o de más de 2 kg;
+  - líquidos, aerosoles o baterías grandes;
+  - marcas o personajes con licencia;
+  - salud y cosmética con promesas (eso incluye «adelgaza», «cura» o «quita el dolor»);
+  - armas, contenido adulto, juguetes para menores de 3 años y productos para bebés.
+- **Lo legal lo decide el asesor:** si dudas, apúntalo en `notas` y no opines. Si un producto lleva enchufe o pilas, pon en `notas` «eléctrico: asesor (marcado CE)».
 
-**A. Descubrir (lo que YA se vende)**
-1. **TikTok:** `https://www.tiktok.com/search/video?q=BUSQUEDA`
-   - Busca en español («cosas de amazon», «producto viral», «me lo compré por tiktok», «regalo original», «para mi gato», «para mi perro», «habitación aesthetic», «san valentín regalo», «orden casa») y en inglés («tiktok made me buy it», «amazon finds», «product for cat», «room decor»).
-   - De cada vídeo de producto reciente: abre el perfil de la cuenta.
-     - ¿Tiene tienda o enlace en la biografía? → `vendedor`.
-     - Visitas de ese vídeo → `visitas_o_dias`.
-   - Solo entran vídeos de los últimos 30 días con 100.000 visitas o más.
-2. **Instagram:** `https://www.instagram.com/explore/search/keyword/?q=BUSQUEDA`. Lo mismo, con reels. Si pide iniciar sesión y Fran no la tiene abierta, sáltalo.
-3. **Biblioteca de anuncios de Meta:** `https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q=BUSQUEDA&search_type=keyword_unordered&media_type=all`
-   - Búsquedas: «envío gratis», «2x1», «pago contra reembolso», más la familia. Repite con `country=US` y «free shipping».
-   - Apunta: fecha «En circulación desde» (días → `visitas_o_dias`), «X anuncios usan este contenido» (→ `versiones_anuncio`) y cuántos anunciantes distintos venden lo mismo.
-4. **Amazon.es:** `https://www.amazon.es/gp/movers-and-shakers/` y `https://www.amazon.es/gp/bestsellers/` en hogar, mascotas, iluminación y deportes. Sirve como fuente de ideas y como precio de referencia.
+## 2. Qué buscamos: ganadores con la ola a favor
+Un producto es bueno si **pasa los filtros** (márgenes, que alguien lo venda, comentarios, demo honesta, entrega) **y la ola está a favor**. Las fases las calcula el script con lo que midas:
 
-**B. Completar cada candidato (2-3 páginas por producto como máximo)**
-5. **Coste:**
-   - Dropea primero (busca el producto en el catálogo) → `coste`, `proveedor`=Dropea, `dias_envio`=2.
-   - Si no está: AliExpress `https://www.aliexpress.com/wholesale?SearchText=BUSQUEDA&SortType=total_tranpro_desc` → `coste` y `proveedor`=CJ/AliExpress, con nota [ESTIMACIÓN: el coste de CJ puede variar].
-6. **Precio de referencia:**
-   - Amazon.es `https://www.amazon.es/s?k=BUSQUEDA` y Lidl `https://www.lidl.es/q/search?q=BUSQUEDA`.
-   - Apunta el precio del MISMO artículo más barato → `precio_amazon_lidl` (vacío si no está).
-7. **Nuestro precio** (`precio_nuestro`): el suelto en orgánico es 29,90 o 34,90; en Meta, 59,90, 69,90 o 79,90. Elige el que deje margen sin ser más del doble del de Amazon.
-8. **Prueba de comentarios** (solo candidatos de orgánico que hayan pasado el paso 1): en el vídeo viral, lee los 50 primeros comentarios.
-   - `com_donde` = cuántos preguntan «dónde lo compro» o piden el enlace.
-   - `com_mas_barato` = cuántos dicen «en Amazon / Temu / Lidl está a X».
-9. **El resto de filtros** (si/no):
-   - O2: alguien lo vende con un vídeo de 100.000 visitas o más en 30 días.
-   - O4: la demo es honesta con IA, porque es de ambiente o emoción (si es de antes y después, pon «no» y en notas «muestra»).
-   - O5: se vende en las próximas 6 semanas (míralo en Google Trends: `https://trends.google.es/trends/explore?geo=ES&q=BUSQUEDA`).
-   - O6: entrega en 72 h o menos, o hasta 9 días.
-   - M3: 3 anunciantes o más, uno con anuncios desde hace 30 días o más y 4 versiones o más.
-   - M4: hay un gancho probado.
-   - M5: sin promesas de salud y con muestra en 2-3 días.
-   - M6: fechas desde el 8-10 de enero.
-   - `senales` (0-4): viral de una cuenta que vende; anuncio de 30 días o más; 3 vendedores o más; funciona fuera y nadie lo hace en español.
+| Fase | Qué se ve | Qué hacemos |
+|---|---|---|
+| **FUERA_NO_AQUI** | Funciona en EE. UU. o Francia (3 anunciantes o más, o virales de millones) y en España lo hacen 0-2 cuentas | **La mejor:** llegar primero en español (Marc 8OqvpohPMvo) |
+| **EMERGENTE** | 1-3 cuentas en España; el primer viral, hace 30 días o menos; anunciantes nuevos | Muy buena: entrar ya |
+| **SUBIENDO** | 3-6 cuentas y siguen saliendo vídeos de 100.000 visitas o más | Buena: entrar con ángulo propio |
+| **ESTABLE** | Demanda de todo el año, sin pico | Válida si el margen es bueno |
+| **PICO** | 7 cuentas o más, 15 anunciantes o más, o copia barata a la vista | Solo con público o ángulo nuevo (`angulo_nuevo`) |
+| **SATURADO** | Trends baja y sin virales recientes | Fuera |
 
-**C. Evaluar (automático)**
-10. Ejecuta: `python .claude/skills/buscador-producto/evaluar.py trebolly/busquedas/AAAA-MM-DD.csv`
-    - Si `python` no existe en Windows, usa `C:\Users\frangalveez\.graphify-venv\Scripts\python.exe`.
-    - El script calcula los márgenes (suelto, packs y media), O1, M1, O3 y M2, y da el veredicto: FINALISTA, FALTAN DATOS o NO PASA. Después ordena.
-11. **Segunda vuelta** (una sola): a los 5 primeros con «FALTAN DATOS» complétales lo que falte (máximo 15 páginas más) y vuelve a ejecutar el script.
+Los umbrales de cada fase (7 cuentas, 15 anunciantes, 30 días) son una **estimación inicial** [ESTIMACIÓN]. Se ajustan con los resultados de los lanzamientos (`memoria/lecciones.md`). Una ola suele durar semanas: un viral de TikTok puede llegar al pico en un mes [DATO: guías del sector, no estudios]. Por eso, en EMERGENTE y SUBIENDO va primero el proveedor con entrega en 24-72 h (Dropea, o un almacén en la UE).
 
-## 3. El informe para Fran (en el chat, corto)
-- **Arriba:** los 3 mejores FINALISTAS. De cada uno:
-  - enlaces (vídeo, cuenta que lo vende, anuncio, Amazon, proveedor);
-  - márgenes;
-  - un ángulo con público nuevo (qué cambiar respecto a quien lo vende);
-  - 3 ganchos;
-  - IA o muestra.
-- **Debajo:** cuántos candidatos se miraron y qué fuentes fallaron (captcha, inicio de sesión).
-- **Recomendación:** cuál lanzar el lunes en orgánico y si alguno vale para Meta en enero. Marca [DATO] lo visto y [ESTIMACIÓN] lo calculado.
-- **Si no hay ningún finalista:** dilo claro, di qué filtro tumbó a más productos y propone la siguiente pasada (otras familias). No bajes los filtros por tu cuenta.
+**El patrón más fuerte que tenemos** [DATO, `trebolly/analisis-perfiles-instagram.md`]: las cuentas ganadoras son **nuevas (1-2 meses), de un solo producto** y publican 1-4 reels al día. Tienen una mediana de 30.000-170.000 visitas y máximos de millones. **Encontrar cuentas así es encontrar una ola.**
 
-## 4. Al acabar
-- Añade una línea a `memoria/estado.md` (fecha, nº de candidatos, finalistas, siguiente paso).
-- Si aprendiste algo de las fuentes (una URL que ya no va, un bloqueo), apúntalo en `memoria/lecciones.md`.
-- `git add` + commit + push a la rama de trabajo.
+## 3. La pasada
+### A. Radar de olas (sobre la mitad del tiempo)
+1. **Cuentas a vigilar** (`references/cuentas-vigilar.md`): en cada una, mira los 6 últimos vídeos. ¿Ha cambiado de producto o sacado uno nuevo? Eso es un candidato.
+2. **Cazar cuentas nuevas de un solo producto:** en TikTok e Instagram (búsquedas de `references/fuentes.md`), quédate con las cuentas que cumplan todo esto:
+   - el primer vídeo es de hace 90 días o menos;
+   - tienen 150 publicaciones o menos;
+   - la mediana de sus 12 últimos vídeos es de 30.000 visitas o más;
+   - el enlace va a una tienda de un solo producto.
 
-## Automatizar
-Para que se haga sola cada día: en la app de escritorio de Claude, Fran puede crear una tarea programada que diga «busca producto, carril los dos, familias por defecto», en la carpeta TIENDA DROPSHIPPING [NO SEGURO: depende de su versión de la app]. Chrome tiene que estar abierto con la extensión.
+   Su producto es candidato. Apunta el país de la cuenta.
+3. **Biblioteca de anuncios, anuncios nuevos:**
+   - En EE. UU. y Francia: anuncios que empezaron en los últimos 14 días, con varios anunciantes distintos para el mismo producto → `anunciantes_fuera`.
+   - Después busca ese producto en España → `anunciantes_es` y `anunciantes_es_nuevos_14d`.
+4. **Amazon.es, «Productos de mayor movimiento»** en las categorías de las familias. Lo que sube y no es de marca es candidato. Si aparece ahí → `amazon_movers` = si.
+5. **Google Trends, 3 meses, España:** en «Consultas relacionadas», pestaña «En aumento». Los términos de producto que suben son candidatos.
+
+Objetivo: **25-40 candidatos** en unas 35 páginas.
+- Si a los 45 minutos tienes menos de 15, amplía a otras familias. No relajes los filtros.
+- **Cribado rápido antes del paso B**, sin abrir más páginas:
+  - quita los repetidos (`--visto`), los excluidos de la regla 1 y los que no pueden dar margen (coste visto o estimado por encima de 8 € en orgánico o de 23 € en Meta);
+  - de los que queden, sigue solo con los **15 de ola más clara**.
+
+**Presupuesto de páginas:** radar unas 35, completar unas 45 (15 × 3) y verificar 10. Total, 90.
+
+### B. Completar cada candidato (3-4 páginas por producto como máximo)
+6. **Medir la ola:** busca el producto en TikTok y en Instagram (España).
+   - `cuentas_es_30d` = cuentas distintas en España que lo han publicado en 30 días. Cuéntalas entre los 30 primeros resultados de la búsqueda en TikTok, más los de Instagram.
+   - `videos_100k_14d` = vídeos de 100.000 visitas o más en 14 días.
+   - `dias_desde_primer_viral_es`.
+   - `trends`: sube, plano o baja.
+   - `copia_barata` = si, si en los comentarios o en Lidl o Temu aparece el mismo artículo muy barato.
+7. **Coste:**
+   - Dropea primero (catálogo, con la sesión de Fran) → `coste`, `proveedor`=Dropea, `dias_envio`=2.
+   - Si no está, AliExpress → `proveedor`=AliExpress, con nota [ESTIMACIÓN] (el script suma el envío y la aduana).
+8. **Precio de referencia:** el MISMO artículo más barato en Amazon.es o Lidl → `precio_amazon_lidl` (vacío si no está).
+9. **Nuestro precio:** en orgánico 29,90 o 34,90 €; en Meta 59,90, 69,90 o 79,90 €. Elige el más bajo que deje margen. El script te da `coste_max_organico` y `coste_max_meta` para comprobarlo.
+10. **Prueba de comentarios** (orgánico): 50 primeros comentarios del vídeo viral → `com_donde` y `com_mas_barato`.
+11. **Filtros manuales** (si/no):
+    - O2, O4, O5, O6 (orgánico) y M3, M4, M5, M6 (Meta), según `references/campos.md`;
+    - `demo` = «IA» si se enseña con ambiente o emoción; «muestra» si es de antes y después;
+    - `senales` (0-4);
+    - `angulo_nuevo` (público o uso que nadie trabaja, Marc 8eo_7E1fiSA);
+    - `gancho_viral`: el texto o la acción de los 3 primeros segundos del viral, para copiar el patrón y no el vídeo;
+    - `enlaces` (vídeo, cuenta, anuncio, Amazon, proveedor).
+
+### C. Evaluar
+12. `python .claude/skills/buscador-producto/evaluar.py trebolly/busquedas/AAAA-MM-DD.json`
+    - En Windows, si no existe `python`: `C:\Users\frangalveez\.graphify-venv\Scripts\python.exe`.
+    - La primera vez de cada sesión, ejecuta antes `--prueba`: tiene que decir «TODO BIEN».
+13. **Segunda vuelta** (una sola): completa los 5 primeros que salgan como «FALTAN DATOS» (20 páginas como máximo) y vuelve a evaluar.
+14. **Verificar a los finalistas:** vuelve a abrir el vídeo viral y el anuncio o la tienda de los 3 primeros. Confirma visitas, fecha y precio. Si algo no cuadra, corrige el JSON y vuelve a evaluar. **No se informa de nada sin verificar.**
+
+## 4. El informe para Fran (en el chat, corto y claro)
+1. **Una línea:** cuántos candidatos, cuántos finalistas y qué fuentes fallaron.
+2. **Los 3 mejores finalistas**, ordenados por nota. De cada uno:
+   - **qué es** y **fase de la ola**, con el porqué en una línea;
+   - **números:** precio, coste, margen del suelto y margen medio con packs (o el de Meta);
+   - **pruebas:** enlaces al vídeo viral, a la cuenta o anuncio y a Amazon o Lidl [DATO];
+   - **ángulo:** el público nuevo y 3 ganchos (emoción primero y una persona en los 3 primeros segundos, Marc YOgCnLtNgHE);
+   - **demo:** con IA o con muestra (Dropea, 24-48 h).
+3. **Recomendación:** cuál lanzar el lunes en orgánico y si alguno sirve para Meta en enero.
+4. **Si no hay finalistas:** dilo claro, di qué filtro tumbó a más productos (sale en el informe) y propone otras familias. **No bajes los filtros:** eso lo deciden los socios.
+
+## 5. Al acabar
+- Cierra las pestañas que abriste.
+- Añade una línea a `memoria/estado.md`: fecha, candidatos, finalistas y siguiente paso.
+- Si una fuente cambió (otra URL, un botón nuevo, un bloqueo), apúntalo en `memoria/lecciones.md` y corrige `references/fuentes.md`.
+- Commit y push a la rama de trabajo.
+
+## 6. Si algo falla
+| Problema | Qué hacer |
+|---|---|
+| La extensión no responde (2-3 intentos) | Para y avisa a Fran; no sigas a ciegas |
+| Captcha, inicio de sesión o bloqueo | Cierra esa fuente para toda la pasada y sigue con las demás |
+| TikTok no enseña las visitas en la búsqueda | Ábrelas en el perfil de la cuenta (cada vídeo enseña sus visitas) |
+| La Biblioteca no deja filtrar por fecha en la URL | Usa el filtro de la pantalla y copia la URL resultante en `references/fuentes.md` |
+| Dropea pide iniciar sesión | Pide a Fran que la abra; mientras tanto, usa AliExpress con [ESTIMACIÓN] |
+| El script falla | Ejecuta `--prueba`; si falla, para y avisa: no calcules márgenes a mano |
+
+## 7. Que se haga sola
+- **En la app de escritorio de Claude:** tarea programada semanal (por ejemplo, el domingo por la mañana) con el texto «busca producto, carril los dos, familias por defecto», en la carpeta del proyecto [NO SEGURO: depende de la versión de la app].
+- **Lo que hace falta:** el ordenador encendido y Chrome abierto con la extensión.
+- **El lunes:** los socios solo leen el informe y deciden.

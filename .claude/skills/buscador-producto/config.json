@@ -1,0 +1,24 @@
+{
+ "_nota": "Valores que puede cambiar Fran. Costes según la fórmula de los socios (dic-2026). Comprobar con Dropea y el asesor.",
+ "iva_venta": 0.21,
+ "pasarela_pct": 0.021,
+ "pasarela_fijo": 0.3,
+ "dropea_preparacion": 1.0,
+ "dropea_envio": 3.86,
+ "iva_servicios": 0.18,
+ "iva_coste_no_recuperable": 0.0,
+ "extra_envio_cj": 6.0,
+ "pack2_multiplicador": 1.45,
+ "pack3_multiplicador": 1.85,
+ "reparto_1_2_3": [
+  0.5,
+  0.4,
+  0.1
+ ],
+ "organico_margen_suelto_min": 10,
+ "organico_margen_medio_min": 15,
+ "meta_margen_min": 35,
+ "senales_min": 2,
+ "revisar_vistos_tras_dias": 30,
+ "_nota_iva_coste": "0 = fórmula de los socios. Pon 0.21 si el IVA del coste del producto no se recupera (versión prudente). Lo decide el asesor."
+}
